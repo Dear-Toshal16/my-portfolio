@@ -1,0 +1,16 @@
+{
+  "theme": {
+    "extend": {
+      "colors": {
+        "pastel": "#B6CEB4",
+        "pastel-light": "#DCEAD3",
+        "pastel-dark": "#8FAF89",
+        "beige": "#F5F3E7",
+        "text": "#1E1E1E",
+        "card": "#FFFFFF",
+        "card-alt": "#F8F9F8",
+        "rose": "#E6B8B8"
+      }
+    }
+  }
+}
