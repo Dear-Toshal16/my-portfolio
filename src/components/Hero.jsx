@@ -16,7 +16,7 @@ export default function Hero() {
         className="text-left max-w-xl"
       >
         <h2 className="text-4xl md:text-5xl font-bold mb-4 text-pastel-dark">
-          Hi, I’m <span className=" text-pastel">Toshal Deshmukh</span>
+          Hi, I’m <span className="text-pastel">Toshal Deshmukh</span>
         </h2>
 
         <p className="text-xl md:text-2xl mb-4 text-rose font-semibold">
@@ -24,7 +24,7 @@ export default function Hero() {
             sequence={[
               "Full Stack Web Developer", 1000,
               "Problem Solver", 1000,
-              "Continues Learner", 1000,
+              "Continuous Learner", 1000,
               "Tech Enthusiast", 1000,
             ]}
             wrapper="span"
@@ -34,7 +34,7 @@ export default function Hero() {
         </p>
 
         <p className="text-lg leading-relaxed mb-8 text-gray-700">
-          I build fast, scalable apps with clean code and strong DSA.
+          Engineering scalable solutions with clarity, speed, and purpose
         </p>
 
         <a
@@ -52,11 +52,13 @@ export default function Hero() {
         transition={{ duration: 0.8 }}
         className="flex justify-center md:justify-end"
       >
-        <img
-          src="/hero-image.png"
-          alt="Developer illustration"
-          className="w-80 md:w-[480px] rounded-2xl shadow-lg"
-        />
+        <div className="w-64 h-64 md:w-96 md:h-96 rounded-full overflow-hidden shadow-xl border-4 border-pastel-dark">
+          <img
+            src="/hero-image.png"
+            alt="Developer illustration"
+            className="w-full h-full object-cover"
+          />
+        </div>
       </motion.div>
     </section>
   );
