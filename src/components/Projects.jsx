@@ -17,8 +17,8 @@ const projects = [
     desc: "An interactive platform for managing courses, quizzes, and progress tracking.",
     tech: ["React", "Express", "MongoDB"],
     image: "/projects/learning-img.png",
-    liveLink: "#",
-    githubLink: "#",
+    liveLink: "https://lms-gs.vercel.app/",
+    githubLink: "https://github.com/Dear-Toshal16/learningManage",
     featured: false,
   },
   {
@@ -26,8 +26,8 @@ const projects = [
     desc: "A responsive, fast, and minimal portfolio built with Vite and Tailwind CSS.",
     tech: ["React", "Vite", "Tailwind CSS"],
     image: "/projects/portfolio-img.png",
-    liveLink: "#",
-    githubLink: "#",
+    liveLink:"https://my-portfolio-brown-eta.vercel.app/",
+    githubLink:"https://github.com/Dear-Toshal16/my-portfolio",
     featured: false,
   },
 ];
